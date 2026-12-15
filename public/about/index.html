@@ -67,6 +67,14 @@
     .exp-row:last-child {
       border-bottom: 1px solid #b8b3ac;
     }
+    img, video {
+      -webkit-user-drag: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    @media print {
+      body { display: none !important; }
+    }
   </style>
 </head>
 <body>
@@ -364,5 +372,14 @@
     </footer>
 
   </main>
+  <script>
+    document.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+    document.addEventListener('dragstart', function (e) { e.preventDefault(); });
+    document.addEventListener('keydown', function (e) {
+      if ((e.ctrlKey || e.metaKey) && ['s', 'p', 'u'].indexOf(e.key.toLowerCase()) !== -1) {
+        e.preventDefault();
+      }
+    });
+  </script>
 </body>
 </html>
