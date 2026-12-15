@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+  <rect x="10" y="10" width="120" height="120" rx="12" stroke="#2E2B28" stroke-width="1.5" opacity="0.22"/>
+  <path d="M70 72C70 52 54 38 38 40C38 58 52 72 70 72Z" stroke="#2E2B28" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M70 72C70 52 86 38 102 40C102 58 88 72 70 72Z" stroke="#2E2B28" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="70" y1="72" x2="70" y2="82" stroke="#2E2B28" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="70" y="101" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" letter-spacing="1.8" fill="#2E2B28">RC SPICES</text>
+  <text x="70" y="116" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.6" fill="#5F5A54">RCSPICES.IN</text>
+</svg>

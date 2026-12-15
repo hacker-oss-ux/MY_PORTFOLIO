@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+  <rect x="10" y="10" width="120" height="120" rx="12" stroke="#2E2B28" stroke-width="1.5" opacity="0.22"/>
+  <ellipse cx="70" cy="56" rx="34" ry="18" stroke="#2E2B28" stroke-width="2.2" transform="rotate(-14 70 56)"/>
+  <text x="70" y="64" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" letter-spacing="1" fill="#2E2B28">NeST</text>
+  <text x="70" y="102" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" letter-spacing="1.8" fill="#5F5A54">DIGITAL ACADEMY</text>
+</svg>

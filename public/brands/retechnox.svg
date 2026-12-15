@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+  <rect x="10" y="10" width="120" height="120" rx="12" stroke="#2E2B28" stroke-width="1.5" opacity="0.22"/>
+  <path d="M70 28L98 40V64C98 81 85.5 94 70 100C54.5 94 42 81 42 64V40L70 28Z" stroke="#2E2B28" stroke-width="2.5"/>
+  <text x="70" y="70" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="800" letter-spacing="1.5" fill="#2E2B28">RTX</text>
+  <text x="70" y="115" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.8" fill="#5F5A54">RETECHNOX</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+  <rect x="10" y="10" width="120" height="120" rx="12" stroke="#2E2B28" stroke-width="1.5" opacity="0.22"/>
+  <g fill="#2E2B28">
+    <text x="70" y="76" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" letter-spacing="4">IBM</text>
+    <rect x="24" y="48" width="92" height="2" fill="#FAF9F6"/>
+    <rect x="24" y="55" width="92" height="2" fill="#FAF9F6"/>
+    <rect x="24" y="62" width="92" height="2" fill="#FAF9F6"/>
+    <rect x="24" y="69" width="92" height="2" fill="#FAF9F6"/>
+  </g>
+  <text x="70" y="102" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.2" fill="#5F5A54">ICE · SKILLSBUILD</text>
+</svg>
