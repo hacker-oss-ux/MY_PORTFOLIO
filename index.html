@@ -267,4 +267,41 @@ social
   <a class="to-link-underline" href="https://ajay-girish-credentials.vercel.app" aria-label="Credentials" target="_blank" rel="noreferrer" data-to-link-underline> Credentials </a>
   <a class="to-link-underline" href="https://www.instagram.com/mr__cluche_r/" aria-label="Instagram" target="_blank" rel="noreferrer" data-to-link-underline> Instagram </a>
   <a class="to-link-underline" href="https://wa.me/916238550283" aria-label="WhatsApp" target="_blank" rel="noreferrer" data-to-link-underline> WhatsApp </a>
-</nav> </div> </div> <div class="flex items-start justify-between border-t border-[#3a3632] pt-5 text-[calc(1.1_*_var(--scale))] uppercase leading-[1.4] md:hidden"> <p>© 2026 — ajay girish</p> <p>folio — edition</p> </div> </div> </div> </section> <script type="module" src="/_astro/Footer.astro_astro_type_script_index_0_lang.En_bDpoP.js"></script> </div> </div> </div>  </main> <script type="module" src="/_astro/Layout.astro_astro_type_script_index_0_lang.78jby32H.js"></script> </body> </html> <script type="module" src="/_astro/index.astro_astro_type_script_index_0_lang.FpIfv3r_.js"></script>
+</nav> </div> </div> <div class="flex items-start justify-between border-t border-[#3a3632] pt-5 text-[calc(1.1_*_var(--scale))] uppercase leading-[1.4] md:hidden"> <p>© 2026 — ajay girish</p> <p>folio — edition</p> </div> </div> </div> </section> <script type="module" src="/_astro/Footer.astro_astro_type_script_index_0_lang.En_bDpoP.js"></script> </div> </div> </div>  </main> <script type="module" src="/_astro/Layout.astro_astro_type_script_index_0_lang.78jby32H.js"></script> <script>
+(function () {
+  function scrollToHorizontalTarget(hash) {
+    var id = (hash || '').replace(/^#/, '');
+    if (!id || id === 'site-top') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    var target = document.getElementById(id);
+    if (!target) return;
+    if (window.innerWidth < 768) {
+      target.scrollIntoView({ behavior: 'smooth' });
+      return;
+    }
+    var track = document.querySelector('[data-horizontal-track]');
+    if (!track) return;
+    var maxX = track.scrollWidth - window.innerWidth;
+    var maxY = document.documentElement.scrollHeight - window.innerHeight;
+    if (maxX > 0 && maxY > 0) {
+      var targetY = Math.max(0, Math.min(maxY, Math.round((target.offsetLeft / maxX) * maxY)));
+      window.scrollTo({ top: targetY, behavior: 'smooth' });
+    }
+  }
+  window.addEventListener('hashchange', function () {
+    setTimeout(function () { scrollToHorizontalTarget(window.location.hash); }, 350);
+  });
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('#fullscreen-menu a[data-nav-item]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href === '/' || href.indexOf('/#') === 0) {
+      var h = href === '/' ? '#site-top' : href.slice(1);
+      setTimeout(function () { scrollToHorizontalTarget(h); }, 750);
+    }
+  }, true);
+})();
+</script>
+</body> </html> <script type="module" src="/_astro/index.astro_astro_type_script_index_0_lang.FpIfv3r_.js"></script>
